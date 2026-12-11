@@ -1,0 +1,4 @@
+todo_data/
+shorturl_data/
+*.db
+*.db-journal
